@@ -9,7 +9,6 @@
   <a href="https://www.instagram.com/iamguiler" title="Instagram"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&amp;logo=instagram&amp;logoColor=E4405F" alt="Instagram" /></a>
   <a href="https://www.youtube.com/@iamguiler" title="YouTube"><img src="https://img.shields.io/badge/YouTube-000000?style=for-the-badge&amp;logo=youtube&amp;logoColor=FF0000" alt="YouTube" /></a>
   <a href="mailto:guilerstudies@gmail.com" title="Gmail"><img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&amp;logo=gmail&amp;logoColor=EA4335" alt="Gmail" /></a>
-  <a href="https://linktr.ee/iamguiler" title="Linktree"><img src="https://img.shields.io/badge/Linktree-000000?style=for-the-badge&amp;logo=linktree&amp;logoColor=43E55E" alt="Linktree" /></a>
   <a href="https://discord.com/users/627366341694980097" title="Discord"><img src="https://img.shields.io/badge/Discord-000000?style=for-the-badge&amp;logo=discord&amp;logoColor=5865F2" alt="Discord" /></a>
 </p>
 
@@ -40,14 +39,6 @@
   <a href="https://guiler.vercel.app/en" title="View my portfolio"><img src="https://img.shields.io/badge/Material%20UI-000000?style=for-the-badge&amp;logo=mui&amp;logoColor=007FFF" alt="Material UI" /></a>
   <a href="https://guiler.vercel.app/en" title="View my portfolio"><img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&amp;logo=shadcnui&amp;logoColor=FFFFFF" alt="shadcn/ui" /></a>
   <a href="https://guiler.vercel.app/en" title="View my portfolio"><img src="https://img.shields.io/badge/Tailwind%20CSS-000000?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=06B6D4" alt="Tailwind CSS" /></a>
-</p>
-
-### Mobile
-
-<p>
-  <a href="https://guiler.vercel.app/en" title="View my portfolio"><img src="https://img.shields.io/badge/React%20Native-000000?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" alt="React Native" /></a>
-  <a href="https://guiler.vercel.app/en" title="View my portfolio"><img src="https://img.shields.io/badge/Expo-000000?style=for-the-badge&amp;logo=expo&amp;logoColor=FFFFFF" alt="Expo" /></a>
-  <a href="https://guiler.vercel.app/en" title="View my portfolio"><img src="https://img.shields.io/badge/Swift-000000?style=for-the-badge&amp;logo=swift&amp;logoColor=F05138" alt="Swift" /></a>
 </p>
 
 ### Applied AI
@@ -88,6 +79,14 @@
   <a href="https://guiler.vercel.app/en" title="View my portfolio"><img src="https://img.shields.io/badge/pytest-000000?style=for-the-badge&amp;logo=pytest&amp;logoColor=0A9EDC" alt="pytest" /></a>
   <a href="https://guiler.vercel.app/en" title="View my portfolio"><img src="https://img.shields.io/badge/Selenium-000000?style=for-the-badge&amp;logo=selenium&amp;logoColor=43B02A" alt="Selenium" /></a>
   <a href="https://guiler.vercel.app/en" title="View my portfolio"><img src="https://img.shields.io/badge/Postman-000000?style=for-the-badge&amp;logo=postman&amp;logoColor=FF6C37" alt="Postman" /></a>
+</p>
+
+### Mobile
+
+<p>
+  <a href="https://guiler.vercel.app/en" title="View my portfolio"><img src="https://img.shields.io/badge/React%20Native-000000?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" alt="React Native" /></a>
+  <a href="https://guiler.vercel.app/en" title="View my portfolio"><img src="https://img.shields.io/badge/Expo-000000?style=for-the-badge&amp;logo=expo&amp;logoColor=FFFFFF" alt="Expo" /></a>
+  <a href="https://guiler.vercel.app/en" title="View my portfolio"><img src="https://img.shields.io/badge/Swift-000000?style=for-the-badge&amp;logo=swift&amp;logoColor=F05138" alt="Swift" /></a>
 </p>
 
 ### Development & Collaboration
